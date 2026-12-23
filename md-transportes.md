@@ -5,9 +5,9 @@ Sistema de uma transportadora de Manaus. São quatro partes no mesmo banco de da
 [Abrir o site](https://bright-klepon-70c3d3.netlify.app)
 
 <p>
-<img src="img/md-gestao.webp" width="230" alt="Aplicativo do dono, com os pedidos que precisam de atenção">
-<img src="img/md-equipe.webp" width="230" alt="Aplicativo da equipe, com a tarefa do motorista">
-<img src="img/md-rastreio.webp" width="230" alt="Página de acompanhamento que o cliente recebe">
+<img src="img/md-gestao.webp" width="31%" alt="Aplicativo do dono, com os pedidos que precisam de atenção">
+<img src="img/md-equipe.webp" width="31%" alt="Aplicativo da equipe, com a tarefa do motorista">
+<img src="img/md-rastreio.webp" width="31%" alt="Página de acompanhamento que o cliente recebe">
 </p>
 
 ## O problema

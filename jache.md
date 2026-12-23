@@ -5,9 +5,9 @@ Controle de encomendas para a portaria de um condomínio de casas. O porteiro re
 Desenhado para o Condomínio Parque Morumbi, em Parnamirim. A versão de demonstração está pronta.
 
 <p>
-<img src="img/ja-painel.webp" width="230" alt="Painel da portaria, com as encomendas aguardando retirada">
-<img src="img/ja-morador.webp" width="230" alt="Tela do morador, com o código da encomenda">
-<img src="img/ja-portaria.webp" width="230" alt="Portaria conferindo o código de retirada">
+<img src="img/ja-painel.webp" width="31%" alt="Painel da portaria, com as encomendas aguardando retirada">
+<img src="img/ja-morador.webp" width="31%" alt="Tela do morador, com o código da encomenda">
+<img src="img/ja-portaria.webp" width="31%" alt="Portaria conferindo o código de retirada">
 </p>
 
 ## Como funciona
